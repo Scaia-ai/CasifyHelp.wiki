@@ -14,3 +14,6 @@ Please note, this account is an admin account and has two additional tabs that a
 
 ![image](https://github.com/Scaia-ai/CasifyHelp/assets/29135459/c2a11711-c19a-4a43-903d-e6eb476f0063)
 
+The HELP button is at the three vertical dots to the right of the user name. Click on the dots and then a menu will appear with the option to switch users (if available), log out and for the HELP page that will lead you to this wiki page. 
+
+![image](https://github.com/Scaia-ai/CasifyHelp/assets/29135459/35339a9a-2a50-4de8-8f73-94f4f4c10385)
