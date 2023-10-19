@@ -19,3 +19,5 @@ Please note, this account is an admin account and has two additional tabs that a
 The HELP button is at the three vertical dots to the right of the user name. Click on the dots and then a menu will appear with the option to switch users (if available), change password and for the HELP page that will lead you to this wiki page. 
 
 ![image](https://github.com/Scaia-ai/CasifyHelp/assets/29135459/35339a9a-2a50-4de8-8f73-94f4f4c10385)
+
+If you are experiencing issues using Casify, please follow the instructions on clearing browser cache which can be found here: [Clearing Cache](https://github.com/Scaia-ai/CasifyHelp/wiki/Clearing-Cache)
