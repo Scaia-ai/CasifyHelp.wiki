@@ -6,6 +6,8 @@
 
 This wiki page will help navigate and better utilize the only case management software designed by and for independent and small office defense attorneys. 
 
+If this is your first time using Casify, we encourage you to watch one of our demo videos located here: [Casify Webinar Video](https://vimeo.com/841311707)
+
 The software is a case centric system where on the home page you can view and organize your cases by name, case number, person, charges, data appointed, department and next court date.  
 
 The top navigation bar is always available regardless of which page you are on and from there you can reach your Cases, Persons, Shared Access and Calendar as seen in the red box. The yellow box shows whos files you are currently viewing if you have shared access. This is where you could navigate to another attorneys caseload if you had access. 
