@@ -2,7 +2,7 @@ If you are experiencing issues using Casify or are not seeing new features it is
 
 **Warning:** Clearing your browser cache will clear your saved passwords so please be aware of that when you go to sign in to other applications or websites. 
 
-To begin, click on the three dots in the upper right hand corner above the three dots in Casify:
+To begin, click on the three dots in the upper right hand corner in the browser itself above the three dots in Casify:
 ![image](https://github.com/Scaia-ai/CasifyHelp/assets/29135459/f2272367-b60b-441d-a915-3b6a67b80d64)
 
 Hover over the "More Tools" option and click on "Clear browsing data":
